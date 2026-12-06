@@ -1,6 +1,24 @@
-#include "Streetlight.h"
 #include <iostream>
+#include <string>
 using namespace std;
+
+struct Streetlight {
+    int id;
+    string street;
+    string status;
+
+    Streetlight() {
+        id = 0;
+        street = "";
+        status = "Working";
+    }
+
+    Streetlight(int i, string st, string stat) {
+        id = i;
+        street = st;
+        status = stat;
+    }
+};
 
 struct ListNode {
     Streetlight data;
