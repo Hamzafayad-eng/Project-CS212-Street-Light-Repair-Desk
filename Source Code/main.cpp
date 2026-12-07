@@ -1,5 +1,6 @@
 #include <iostream>
 #include <string>
+#include "Streetlight.h"
 #include "LinkedList.h"
 #include "BST.h"
 #include "Queue.h"
@@ -32,7 +33,7 @@ int main()
     StreetlightList inventorylist;    //بنخزن فيها الشارع و الآي دي و الحالة
     PoleBST bst;                      //بنعمل سيرش علي الآي دي
     RepairQueue queue;                // البلاغات الي عندنا و المفروض تتصلح و الي عليه الدور
-    RepairStack Stack;                // سجل الإصلاحات الي خلصت عشان لو فيه مشكلة نرجعها
+    Stack stack;                // سجل الإصلاحات الي خلصت عشان لو فيه مشكلة نرجعها
     // أمثله 
     inventorylist.insert(1,"Hamza street","Working");
     bst.insert(1);
@@ -99,7 +100,7 @@ int main()
                 inventorylist.remove(id);
                 bst.remove(id);
                 queue.remove(id);
-                Stack.remove(id);
+                stack.remove(id);
                 cout<<"pole id: "<<id<<" deleted"<<endl;
               }
               break;
@@ -183,7 +184,7 @@ int main()
               {
                 cout<<"No broken lights in queue"<<endl;
               }
-              else if(Stack.isFull())   //هل عندنا اماكن للشغل؟
+              else if(stack.IsFull())   //هل عندنا اماكن للشغل؟
               {cout<<"Repair stack is full"<<endl;}
               else
               {
@@ -197,7 +198,7 @@ int main()
                 {   
                     pole->status="Working";
                 }
-                Stack.push(id,tech);   // حطينا الي عملناه هنا أكنها سجل او history
+                stack.push(id,tech);   // حطينا الي عملناه هنا أكنها سجل او history
                 cout<<"pole :"<<id<<"repaired and saved to stack"<<endl; 
                  
               }
@@ -207,29 +208,29 @@ int main()
             {
                 queue.display();
                 cout<<endl;
-                Stack.display();
+                stack.display();
                 break;
             }
             case 10:
             {   
-              if(Stack.isEmpty())
+              if(stack.IsEmpty())
               {
                 cout<<"No recent repairs to undo "<<endl;
               }
               else
               {
-                id=Stack.peek();
+                id=stack.peek();
                 Streetlight* pole = inventorylist.search(id);
                 
               
               if (pole == NULL)
               {
-                Stack.pop();
+                stack.pop();
                 cout<<"Cannot undo:pole id: "<<id<<"was deleted from inventory list"<<endl;
               }
               else if (queue.contains(id))
               {
-                Stack.pop();
+                stack.pop();
                 pole->status= "Broken";
                 cout<<"pole id : "<<id<<"is already in the repair queue (duplicate avoided)"<<endl;
               }
@@ -239,7 +240,7 @@ int main()
               }
               else
               {
-                Stack.pop();
+                stack.pop();
                 pole->status= "Broken";
                 queue.enqueue(id,"Reopened Repair");
                 cout<<"Undo completed for pole id: "<<id<<"now it's Broken and returned to queue"<<endl;
@@ -258,7 +259,7 @@ int main()
                 cout<<" inventory poles: "<<inventorylist.count()<<endl;
                 cout<<" BST id's index"<<bst.count()<<endl;
                 cout<<" size of queue (wating poles to repair) "<<queue.size()<<endl;
-                cout<<" Repairs in stack ( finished pole) : "<<Stack.size()<<endl;
+                cout<<" Repairs in stack ( finished pole) : "<<stack.Size()<<endl;
                 break;
             }
             case 0:
@@ -268,7 +269,8 @@ int main()
             default:
             cout<<"invalid choise of cases"<<endl;
         }
-
+  
+        
     }
 while (choice!= 0);
 return 0;
