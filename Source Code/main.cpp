@@ -3,7 +3,7 @@
 #include "LinkedList.h"
 #include "BST.h"
 #include "Queue.h"
-#include "stack.h"
+#include "Stack.h"
 using namespace std;
 
 int readint ()      // هتقرأ رقم الاختيار في ال cout
