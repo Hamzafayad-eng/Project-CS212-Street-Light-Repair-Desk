@@ -106,7 +106,7 @@ int main()
             }
             case 3:
             {
-              cout<<"Enter pole id to Update";
+              cout<<"Enter pole id to Update"<<endl;
               id=readint();
               Streetlight* pole=inventorylist.search(id);
               if (pole==NULL)
