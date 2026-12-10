@@ -16,11 +16,10 @@ using namespace std;
 class RepairQueue {
 public:
     static const int CAPACITY = 100;   // maximum number of waiting poles
-
+ //    بتقول ان القيمة ثابتهconst 
+// قيمة واحد علي كل الكلاس مش كل اوبجيكت له نسخة من غير الاتنين سوا هيبقي فيه ايرورstatic
 private:
     int poleIDs[CAPACITY];  // pole IDs
-   //    بتقول ان القيمة ثابتهconst 
-// قيمة واحد علي كل الكلاس مش كل اوبجيكت له نسخة من غير الاتنين سوا هيبقي فيه ايرورstatic
     string issues[CAPACITY]; // issue text for each pole (same index as poleIDs)
     int frontIndex;            
     int rearIndex;             
