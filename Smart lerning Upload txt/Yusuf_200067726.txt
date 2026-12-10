@@ -1,6 +1,6 @@
 Course: CS212 - Data Structures
 Project Title: Streetlight Repair Desk
-Registered Practical Section: CRN 7182
+Registered Practical Section: CRN 7180
 Team ID / Number: 77
 Student Name: Yusuf Ahmed Muhammad Sayed
 Student University ID: 200067726
