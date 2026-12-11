@@ -1,7 +1,0 @@
-1
-abc
-10
-Test Street
-5
-10
-0
