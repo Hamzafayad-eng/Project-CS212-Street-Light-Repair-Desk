@@ -22,7 +22,13 @@ Console app in C++ to manage streetlights and repair requests using manual data 
 - Report: project documentation
 - Screenshots: program run screenshots
 - Tests: test cases and Big-O analysis
+Setup
+Requirements:
 
+A C++ compiler that supports C++11
+Visual Studio Code
+The C/C++ extension Microsoft installed in VS Code
+No external libraries are needed. The project uses only the C++ standard
 ### How to Run
 
 Using Visual Studio:
