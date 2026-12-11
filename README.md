@@ -18,10 +18,10 @@ Console app in C++ to manage streetlights and repair requests using manual data 
 - Stack (Stack.h): array stack (LIFO) for recent repairs and undo last repair
 
 ### Folders
-- Source Code: main.cpp, LinkedList.h, BST.h, Queue.h, Stack.h
 - Report: project documentation
 - Screenshots: program run screenshots
-- Tests: test cases and Big-O analysis
+- Source Code: main.cpp, LinkedList.h, BST.h, Queue.h, Stack.h
+- test: test cases and Big-O analysis
   
 ### Setup Requirements:
 
