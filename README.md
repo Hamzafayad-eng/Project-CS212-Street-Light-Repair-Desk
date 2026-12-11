@@ -31,7 +31,7 @@ The C/C++ extension Microsoft installed in VS Code
 No external libraries are needed. The project uses only the C++ standard
 ### How to Run
 
-Using Visual Studio:
+Using Visual Studio Code:
 1. Download or clone the repo
 2. Open Visual Studio and add all files inside Source Code
 3. Press Ctrl + F5 to build and run
