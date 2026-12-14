@@ -3,7 +3,7 @@
 
 Console app in C++ to manage streetlights and repair requests using manual data structures (without STL)
 
-### Team Members (CRN 7182 - Team 77)
+### Team Members (CRN 7180 ,7182 - Team 77)
 - Mohamed Ahmed Abdelkhalek Gohary - 200038102
 - Yusuf Ahmed Muhammad Sayed - 200067726
 - Bilal Mahmoud Fahmy Mahmoud - 200069114
